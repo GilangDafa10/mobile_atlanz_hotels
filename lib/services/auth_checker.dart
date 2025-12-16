@@ -1,4 +1,3 @@
-// Tambahkan file baru:  auth_checker.dart
 import 'package:flutter/material.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'pages/login_page.dart';

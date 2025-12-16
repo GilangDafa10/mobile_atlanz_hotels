@@ -429,7 +429,7 @@ class _EditJenisKamarModalState extends State<EditJenisKamarModal> {
                             children: fasilitasList.map((f) {
                               return CheckboxListTile(
                                 title: Text(f.namaFasilitas),
-                                subtitle: Text(f.iconFasilitas),
+                                // subtitle: Text(f.iconFasilitas),
                                 value: selectedFasilitasIds.contains(
                                   f.idFasilitas,
                                 ),

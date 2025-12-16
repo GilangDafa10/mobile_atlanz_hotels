@@ -206,7 +206,7 @@ class _AddJenisKamarModalState extends State<AddJenisKamarModal> {
                     children: fasilitasList.map((f) {
                       return CheckboxListTile(
                         title: Text(f.namaFasilitas),
-                        subtitle: Text(f.iconFasilitas),
+                        // subtitle: Text(f.iconFasilitas),
                         value: selectedFasilitasIds.contains(f.idFasilitas),
                         onChanged: (v) {
                           setState(() {
